@@ -967,6 +967,7 @@ def _create_successor(
         brief_text=f"{brief}\n\n---\n\n{feedback}",
         references_run=rd.run_id,
         route=route,
+        head_sha=str(pack.get("candidateSha") or ""),
     )
     return run_id
 
