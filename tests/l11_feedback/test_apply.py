@@ -9,6 +9,8 @@ from __future__ import annotations
 
 import copy
 import json
+import threading
+from datetime import UTC, datetime, timedelta
 from typing import Any
 
 import pytest
@@ -612,6 +614,40 @@ def test_an_in_flight_duplicate_is_refused_not_forked(
     assert result["applied"] is False
     assert "already being applied" in result["reason"]
     assert result["inFlight"] is True
+
+
+@pytest.mark.parametrize("stale_claim", [False, True])
+def test_claim_updates_are_serialized(
+    run: RunDir, monkeypatch: pytest.MonkeyPatch, stale_claim: bool
+) -> None:
+    identity = "sha256:concurrent"
+    if stale_claim:
+        assert fb.claim_identity(run, identity)
+        old = datetime.now(UTC) - timedelta(seconds=fb.CLAIM_TTL_SECONDS + 60)
+        fb._claim_path(run, identity).write_text(old.isoformat(), encoding="utf-8")
+
+    entered = threading.Event()
+    resume = threading.Event()
+    results: list[bool] = []
+    original = fb._claim_is_stale if stale_claim else fb.utcnow
+
+    def pause(*args: Any) -> Any:
+        if threading.current_thread() is worker:
+            entered.set()
+            assert resume.wait(timeout=10)
+        return original(*args)
+
+    monkeypatch.setattr(fb, "_claim_is_stale" if stale_claim else "utcnow", pause)
+    worker = threading.Thread(target=lambda: results.append(fb.claim_identity(run, identity)))
+    worker.start()
+    try:
+        assert entered.wait(timeout=10)
+        assert fb.claim_identity(run, identity) is False
+    finally:
+        resume.set()
+        worker.join(timeout=10)
+    assert not worker.is_alive()
+    assert results == [True]
 
 
 def test_a_claim_is_released_when_the_work_crashes(
