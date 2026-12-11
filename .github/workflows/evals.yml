@@ -1,0 +1,28 @@
+# Review repository trust, Copilot billing policy and transcript retention before enabling.
+name: Evals
+on:
+  workflow_dispatch: {}
+  pull_request: {}
+permissions:
+  contents: read
+jobs:
+  evals:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      copilot-requests: write
+      pull-requests: write
+    concurrency:
+      group: evals-${{ github.workflow_ref }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: github/evals-action@v0
+        with:
+          working-directory: .
+          suite: merge-gate
+          upload-transcripts: false

@@ -1,0 +1,13 @@
+paths:
+  evals:
+    - evals/security-adversary
+  skills:
+    - .github/skills
+  results: vally-results
+  evalFilenames:
+    - "*.eval.yaml"
+suites:
+  merge-gate:
+    description: Must pass before a pull request can merge
+    evals:
+      - evals/security-adversary/security-adversary.eval.yaml
