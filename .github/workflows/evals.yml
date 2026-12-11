@@ -1,0 +1,35 @@
+# Review repository trust, Copilot billing policy and transcript retention before enabling.
+name: Evals
+on:
+  workflow_dispatch: {}
+  pull_request: {}
+permissions:
+  contents: read
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      copilot-requests: write
+      pull-requests: write
+    concurrency:
+      group: evals-${{ github.workflow_ref }}
+      cancel-in-progress: false
+    steps:
+      # A skipped job reports success, so a required check would pass without running.
+      # Fork pull requests get a read-only token and cannot run the evals, so fail them instead.
+      - name: Refuse pull requests from forks
+        if: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository }}
+        run: |
+          echo "::error::Evals do not run on pull requests from forks. A maintainer must push the branch to this repository to run them."
+          exit 1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: github/evals-action@4c44624fb32c72885e55c92d3eda3d557fb04ec2 # v0.2.5
+        with:
+          working-directory: .
+          suite: merge-gate
+          vally-version: 0.22.0
+          upload-transcripts: false

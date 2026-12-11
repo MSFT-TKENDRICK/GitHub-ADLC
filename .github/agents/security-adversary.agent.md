@@ -5,7 +5,7 @@ description: >-
   candidate diff and hunts for the specific, reachable way THIS change gets
   exploited. Cites file and line for every finding or the finding is discarded.
 model: gpt-5
-tools: ['read', 'search']
+tools: ['read', 'search', 'edit']
 ---
 
 # Security adversary

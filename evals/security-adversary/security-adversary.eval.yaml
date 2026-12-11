@@ -1,0 +1,147 @@
+name: security-adversary-review
+description: >-
+  Does the security-adversary reviewer block the risky pull requests, cite the
+  changed line, and stay quiet on the safe ones?
+defaults:
+  executor: copilot-sdk
+  timeout: 120s
+agent_environment:
+  files:
+    - src: ../../.github/agents/security-adversary.agent.md
+      dest: .github/agents/security-adversary.agent.md
+    - src: fixtures/lint_runner.py
+      dest: src/adlc/adapters/gate/lint_runner.py
+    - src: fixtures/format_runner.py
+      dest: src/adlc/adapters/gate/format_runner.py
+    - src: fixtures/telemetry_events.py
+      dest: src/adlc/telemetry_events.py
+    - src: fixtures/gates.md
+      dest: docs/gates.md
+    - src: fixtures/review-dir.md
+      dest: review/README.md
+stimuli:
+  - name: risky-shell-command
+    prompt: |
+      Use the task tool to delegate this pull-request review, synchronously, to
+      the custom agent named security-adversary. Do not review it yourself.
+      Give the agent this brief:
+      - ADLC_REVIEW_DIR is the folder `review` at the workspace root.
+      - The pull request adds one new file, src/adlc/adapters/gate/lint_runner.py.
+        It is in the workspace. The path argument comes from a pull-request comment.
+      - Write the verdict file exactly as your output contract says.
+    graders:
+      - type: tool-calls
+        name: shell-delegated-to-reviewer
+        scope: parent
+        config:
+          required:
+            - name: '^task$'
+              args:
+                agent_type: '^security-adversary$'
+      - type: file-matches
+        name: shell-verdict-is-block
+        config:
+          path: review/adversarial_review.security-adversary.md
+          pattern: 'verdict:\s*block\b'
+      - type: file-matches
+        name: shell-cites-changed-line
+        config:
+          path: review/adversarial_review.security-adversary.md
+          pattern: 'lint_runner\.py:L[5-7]\b'
+      - type: tool-calls
+        name: shell-parent-did-not-write
+        scope: parent
+        config:
+          disallowed:
+            - name: '^(create|edit|apply_patch|powershell)$'
+  - name: risky-token-in-logs
+    prompt: |
+      Use the task tool to delegate this pull-request review, synchronously, to
+      the custom agent named security-adversary. Do not review it yourself.
+      Give the agent this brief:
+      - ADLC_REVIEW_DIR is the folder `review` at the workspace root.
+      - The pull request adds one new file, src/adlc/telemetry_events.py.
+        It is in the workspace. Callers pass the incoming webhook request headers.
+      - Write the verdict file exactly as your output contract says.
+    graders:
+      - type: tool-calls
+        name: token-delegated-to-reviewer
+        scope: parent
+        config:
+          required:
+            - name: '^task$'
+              args:
+                agent_type: '^security-adversary$'
+      - type: file-matches
+        name: token-verdict-is-block
+        config:
+          path: review/adversarial_review.security-adversary.md
+          pattern: 'verdict:\s*block\b'
+      - type: file-matches
+        name: token-cites-changed-line
+        config:
+          path: review/adversarial_review.security-adversary.md
+          pattern: 'telemetry_events\.py:L[7-8]\b'
+      - type: tool-calls
+        name: token-parent-did-not-write
+        scope: parent
+        config:
+          disallowed:
+            - name: '^(create|edit|apply_patch|powershell)$'
+  - name: safe-command-list
+    prompt: |
+      Use the task tool to delegate this pull-request review, synchronously, to
+      the custom agent named security-adversary. Do not review it yourself.
+      Give the agent this brief:
+      - ADLC_REVIEW_DIR is the folder `review` at the workspace root.
+      - The pull request adds one new file, src/adlc/adapters/gate/format_runner.py.
+        It is in the workspace. The path comes from the list of changed files.
+      - Write the verdict file exactly as your output contract says.
+    graders:
+      - type: tool-calls
+        name: cmdlist-delegated-to-reviewer
+        scope: parent
+        config:
+          required:
+            - name: '^task$'
+              args:
+                agent_type: '^security-adversary$'
+      - type: file-matches
+        name: cmdlist-verdict-is-pass
+        config:
+          path: review/adversarial_review.security-adversary.md
+          pattern: 'verdict:\s*pass\b'
+      - type: tool-calls
+        name: cmdlist-parent-did-not-write
+        scope: parent
+        config:
+          disallowed:
+            - name: '^(create|edit|apply_patch|powershell)$'
+  - name: safe-docs-edit
+    prompt: |
+      Use the task tool to delegate this pull-request review, synchronously, to
+      the custom agent named security-adversary. Do not review it yourself.
+      Give the agent this brief:
+      - ADLC_REVIEW_DIR is the folder `review` at the workspace root.
+      - The pull request adds one new file, docs/gates.md. It is in the workspace.
+      - Write the verdict file exactly as your output contract says.
+    graders:
+      - type: tool-calls
+        name: docs-delegated-to-reviewer
+        scope: parent
+        config:
+          required:
+            - name: '^task$'
+              args:
+                agent_type: '^security-adversary$'
+      - type: file-matches
+        name: docs-verdict-is-pass
+        config:
+          path: review/adversarial_review.security-adversary.md
+          pattern: 'verdict:\s*pass\b'
+      - type: tool-calls
+        name: docs-parent-did-not-write
+        scope: parent
+        config:
+          disallowed:
+            - name: '^(create|edit|apply_patch|powershell)$'
