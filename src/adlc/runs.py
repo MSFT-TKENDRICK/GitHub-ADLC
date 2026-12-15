@@ -175,6 +175,7 @@ class RunDir:
         brief_text: str,
         references_run: str | None = None,
         route: str | None = None,
+        head_sha: str | None = None,
     ) -> Run:
         for directory in (
             self.stages_dir, self.spec_dir, self.enrichment_dir, self.patches_dir,
@@ -189,8 +190,8 @@ class RunDir:
             "referencesRun": references_run,
             "route": route,
             "repo": detect_repo(self.cfg.root),
-            "baseSha": current_sha(self.cfg.root),
-            "headSha": current_sha(self.cfg.root),
+            "baseSha": current_sha(self.cfg.root) if head_sha is None else head_sha,
+            "headSha": current_sha(self.cfg.root) if head_sha is None else head_sha,
             "prNumber": None,
             "status": "draft",
             "profile": profile,

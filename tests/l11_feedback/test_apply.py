@@ -15,7 +15,7 @@ import pytest
 
 from adlc.config import Config
 from adlc.reduce import load_run
-from adlc.runs import RunDir, read_json, sha256_bytes, write_json
+from adlc.runs import RunDir, git, read_json, sha256_bytes, write_json
 from adlc.stages import feedback as fb
 from tests.l11_feedback.conftest import CANDIDATE_SHA, make_run, write_png
 
@@ -68,6 +68,39 @@ def test_revise_creates_a_successor_run(cfg: Config, run: RunDir, pack: dict[str
     successor = RunDir(cfg, result["successorRun"])
     assert successor.exists()
     assert load_run(successor)["referencesRun"] == run.run_id
+
+
+def test_successor_uses_reviewed_commit_not_checkout_head(
+    cfg: Config, run: RunDir, pack: dict[str, Any]
+) -> None:
+    git("init", cwd=cfg.root)
+    git("-c", "user.name=Test", "-c", "user.email=test@example.com",
+        "commit", "--allow-empty", "-m", "reviewed", cwd=cfg.root)
+    reviewed_sha = git("rev-parse", "HEAD", cwd=cfg.root)
+    git("-c", "user.name=Test", "-c", "user.email=test@example.com",
+        "commit", "--allow-empty", "-m", "later", cwd=cfg.root)
+    checkout_sha = git("rev-parse", "HEAD", cwd=cfg.root)
+    assert reviewed_sha != checkout_sha
+
+    pack["candidateSha"] = reviewed_sha
+    for path in (run.path / "seed.json", run.run_json):
+        source = read_json(path)
+        source["headSha"] = reviewed_sha
+        write_json(path, source)
+
+    ordinary = RunDir(cfg, "ordinary")
+    seed = ordinary.create(profile=cfg.profile, brief_text="ordinary")
+    assert seed["baseSha"] == seed["headSha"] == checkout_sha
+
+    first = fb.apply_feedback(cfg, run, copy.deepcopy(pack))
+    successor = RunDir(cfg, first["successorRun"])
+    successor_run = read_json(successor.run_json)
+    assert successor_run["baseSha"] == successor_run["headSha"] == reviewed_sha
+    before = {path.name for path in run.path.parent.iterdir()}
+    replay = fb.apply_feedback(cfg, run, copy.deepcopy(pack))
+    assert replay["replay"] is True
+    assert replay["successorRun"] == first["successorRun"]
+    assert {path.name for path in run.path.parent.iterdir()} == before
 
 
 def test_successor_brief_carries_the_feedback(
