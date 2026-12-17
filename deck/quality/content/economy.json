@@ -1,0 +1,50 @@
+{
+  "id": "economy",
+  "name": "Slide economy",
+  "version": "1.0",
+  "role": "Presentation designer trained in assertion-evidence slides and multimedia learning",
+  "question": "Does each slide carry one claim and one piece of visual evidence, with nothing the audience has to read while the presenter talks?",
+  "scope": "Measure every slide and click state at 1280x720. Count body words (excluding the headline, eyebrow, footer and control labels), text blocks and the share of the content area occupied by a chart, diagram, screenshot or recording. Flag any slide where text reaches the edges, competes with the visual, or repeats what the presenter will say. Paragraph-length callouts, 'inspect' panels full of prose and fine-print caveats are defects; caveats belong in the speaker notes or the appendix.",
+  "sources": [
+    "https://www.assertion-evidence.com/",
+    "Alley & Neeley (2005), Rethinking the design of presentation slides, Technical Communication 52(4)",
+    "Mayer, Multimedia Learning (3rd ed., 2020): redundancy, coherence and spatial-contiguity principles",
+    "Duarte, slide:ology (2008): the three-second glance test",
+    "User feedback 2026-12-10: 'every single slide is just completely filled to every edge with text instead of meaningful information and visual context'"
+  ],
+  "budgets": {
+    "headlineWords": 12,
+    "bodyWords": 30,
+    "textBlocks": 2,
+    "visualShareLesson": 0.4,
+    "coverWords": 30
+  },
+  "criteria": {
+    "one-claim-one-visual": [
+      "Slides are bullet lists or prose with decorative graphics.",
+      "A visual exists but text carries the argument, or two visuals compete.",
+      "Each lesson slide has a sentence headline and one dominant visual that proves it; text is limited to labels and at most one short takeaway.",
+      "The visual alone, with its labels, would let an attendee reconstruct the headline."
+    ],
+    "word-budget": [
+      "Body text routinely exceeds 60 words or wraps across the slide.",
+      "Most slides are within budget but several carry paragraphs, caveat blocks or explanatory panels.",
+      "Every state stays within the measured budgets (headline <= 12 words, body <= 30 words, <= 2 text blocks).",
+      "Words are mostly labels attached to the visual; no sentence repeats the narration."
+    ],
+    "whitespace-and-focus": [
+      "Content fills the canvas edge to edge.",
+      "Margins hold but the slide has several competing regions of similar weight.",
+      "One focal region, generous negative space, and a clear reading order.",
+      "Successive click states add one element at a time so attention follows the explanation."
+    ],
+    "detail-placement": [
+      "Caveats, provenance and code dumps sit on the slide face.",
+      "Detail moved into hidden panels that still require reading prose to understand the slide.",
+      "Slide face shows the point; caveats live in notes or the appendix; code appears only as the smallest excerpt that proves the point, highlighted.",
+      "Optional depth is reachable on demand and never required to understand the timed path."
+    ]
+  },
+  "negative": "A slide with a 30-word headline, a 50-word callout, an 'inspect' panel of caveats and a diagram squeezed into the remaining third fails even if every sentence is true.",
+  "probes": ["word-budget", "visual-share", "edge-clearance"]
+}

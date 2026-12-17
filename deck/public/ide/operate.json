@@ -1,0 +1,141 @@
+{
+  "id": "github-operate",
+  "title": "Operate: failures become issues an agent can pick up",
+  "captureMethod": "playwright-headless-chromium-devtools-screencast",
+  "app": "github.com in headless Chromium, signed out (public pages)",
+  "pill": "Recorded on GitHub",
+  "repository": "MSFT-TKENDRICK/GitHub-ADLC",
+  "commit": "db82011ca4c7e713402edabed4ca906e99d6aacd",
+  "capturedAt": "2026-12-11T12:34:55.546000Z",
+  "durationSec": 51.7,
+  "captures": [
+    {
+      "capture": "operate",
+      "rawRecording": ".rec/evals-operate.mp4",
+      "startedAt": "2026-12-11T12:34:53.046Z",
+      "app": "github.com in headless Chromium, signed out (public pages)",
+      "headAtStart": "db82011ca4c7e713402edabed4ca906e99d6aacd",
+      "workspace": "github.com/MSFT-TKENDRICK/GitHub-ADLC, default branch main at db82011, signed out",
+      "note": "https://github.com/MSFT-TKENDRICK/GitHub-ADLC/issues?q=is%3Aissue%20state%3Aopen%20label%3Aagentic-workflows (Open 14, Closed 0; all opened by github-actions: #54, #53, #52 '[aw] ADLC autoresearch hit engine rate limit (HTTP 429)' opened Sep 28, 21, 14; #50 '[aw] ADLC evidence review failed' and #49 '[aw] ADLC adversarial review failed' opened Sep 1; #46, #45 '... has no AI credits pricing for model (auto)' opened Aug 21). https://github.com/MSFT-TKENDRICK/GitHub-ADLC/issues/52 (opened by github-actions (bot) on Sep 14, label agentic-workflows: 'Workflow Failure', 'Workflow: ADLC autoresearch', 'Branch: main', 'Run: https://github.com/MSFT-TKENDRICK/GitHub-ADLC/actions/runs/34820153796'; 'Engine Rate Limited (HTTP 429): The copilot engine hit provider rate limits and could not complete this run.'; 'What to do next: Retry the workflow after a short delay.'; 'Action Required: Assign this issue to an agent to debug and fix the issue.'). https://github.com/MSFT-TKENDRICK/GitHub-ADLC/actions/workflows/adlc-autoresearch.lock.yml ('12 workflow runs', all 'Scheduled' on main, weekly from Aug 23 to Nov 9, 2026; runs #4, #5 and #6 on Sep 14, 21 and 28 failed, the rest succeeded; run #4 is run 34820153796, the one issue #52 links to; banner 'This scheduled workflow is disabled because there hasn't been activity in this repository for at least 60 days'). The issue list and the workflow's run list were opened by URL; issue #52 was opened by clicking its row."
+    }
+  ],
+  "actions": [
+    "Opened the open issues labelled agentic-workflows: 14, all opened by github-actions",
+    "Scrolled past the rate-limit, evidence review and adversarial review failure reports",
+    "Clicked issue #52: Workflow Failure, the workflow, branch and failed run link",
+    "Pointed at the cause: the copilot engine hit provider rate limits (HTTP 429)",
+    "Scrolled to What to do next and Action Required: assign the issue to an agent to debug and fix it",
+    "Opened the ADLC autoresearch workflow's runs: 12 scheduled runs, weekly",
+    "Scrolled to the three failed September runs"
+  ],
+  "edits": {
+    "speedChanges": [
+      ".rec/evals-operate.mp4 2.5-21.3s at 1.4x",
+      ".rec/evals-operate.mp4 54.5-65.9s at 1.2x",
+      ".rec/evals-operate.mp4 69.4-81.6s at 1.2x"
+    ],
+    "zoom": "Static crop per segment, scaled to 1920x1160; no pixels added or altered",
+    "transitions": "0.3s crossfade between segments",
+    "pointer": "The arrow and click ring were drawn into the page by the recording script so the actions can be followed",
+    "notCaptured": "No workflow ran and no agent was assigned during this clip; it shows failure reports filed between August and September 2026. The run logs were not opened",
+    "burnedInText": false
+  },
+  "timeline": [
+    {
+      "caption": "When an agent workflow fails, an issue is filed for it automatically",
+      "outStart": 0.0,
+      "outEnd": 13.43,
+      "source": ".rec/evals-operate.mp4",
+      "sourceStart": 2.5,
+      "sourceEnd": 21.3,
+      "speed": 1.4,
+      "crop": {
+        "x": 544,
+        "y": 320,
+        "w": 1560,
+        "h": 942
+      }
+    },
+    {
+      "caption": "Each one says which workflow failed and links to the failed run",
+      "outStart": 13.13,
+      "outEnd": 18.87,
+      "source": ".rec/evals-operate.mp4",
+      "sourceStart": 29.96,
+      "sourceEnd": 35.7,
+      "speed": 1,
+      "crop": {
+        "x": 32,
+        "y": 224,
+        "w": 1740,
+        "h": 1052
+      }
+    },
+    {
+      "caption": "Here the agent hit its AI provider's rate limit and could not finish",
+      "outStart": 18.57,
+      "outEnd": 24.58,
+      "source": ".rec/evals-operate.mp4",
+      "sourceStart": 35.79,
+      "sourceEnd": 41.8,
+      "speed": 1,
+      "crop": {
+        "x": 32,
+        "y": 224,
+        "w": 1740,
+        "h": 1052
+      }
+    },
+    {
+      "caption": "Its next step: assign the issue to an agent to debug and fix it",
+      "outStart": 24.28,
+      "outEnd": 32.63,
+      "source": ".rec/evals-operate.mp4",
+      "sourceStart": 44.25,
+      "sourceEnd": 52.6,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 300,
+        "w": 1480,
+        "h": 894
+      }
+    },
+    {
+      "caption": "The workflow that filed it ran every week on a schedule",
+      "outStart": 32.33,
+      "outEnd": 41.83,
+      "source": ".rec/evals-operate.mp4",
+      "sourceStart": 54.5,
+      "sourceEnd": 65.9,
+      "speed": 1.2,
+      "crop": {
+        "x": 640,
+        "y": 192,
+        "w": 1480,
+        "h": 894
+      }
+    },
+    {
+      "caption": "Three September runs failed, and each failure filed one of those issues",
+      "outStart": 41.53,
+      "outEnd": 51.7,
+      "source": ".rec/evals-operate.mp4",
+      "sourceStart": 69.4,
+      "sourceEnd": 81.6,
+      "speed": 1.2,
+      "crop": {
+        "x": 640,
+        "y": 280,
+        "w": 1480,
+        "h": 894
+      }
+    }
+  ],
+  "disclosure": [
+    "Screen capture of public GitHub pages, signed out, driven by a script in headless Chromium, December 11, 2026.",
+    "The pointer and click rings were drawn in so you can follow the actions.",
+    "Cut into 6 steps with crops and short crossfades. Speed changes are marked. No text was added."
+  ],
+  "limits": "Recorded signed out on December 11, 2026 at commit db82011. GitHub has since paused this weekly schedule because the repository had no activity for 60 days, as the banner on the runs page says. The runs page was opened by URL because the issue's workflow link points at the workflow's source file."
+}

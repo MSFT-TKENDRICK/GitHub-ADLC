@@ -1,0 +1,158 @@
+{
+  "id": "github-review",
+  "title": "Review: three reviewer agents on one pull request",
+  "captureMethod": "playwright-headless-chromium-devtools-screencast",
+  "app": "github.com in headless Chromium, signed out (public pages)",
+  "pill": "Recorded on GitHub",
+  "repository": "MSFT-TKENDRICK/GitHub-ADLC",
+  "commit": "db82011ca4c7e713402edabed4ca906e99d6aacd",
+  "pullRequest": 17,
+  "capturedAt": "2026-12-11T12:31:14.879000Z",
+  "durationSec": 51.87,
+  "captures": [
+    {
+      "capture": "review",
+      "rawRecording": ".rec/evals-review.mp4",
+      "startedAt": "2026-12-11T12:31:12.979Z",
+      "app": "github.com in headless Chromium, signed out (public pages)",
+      "headAtStart": "db82011ca4c7e713402edabed4ca906e99d6aacd",
+      "workspace": "github.com/MSFT-TKENDRICK/GitHub-ADLC, default branch main at db82011, signed out",
+      "note": "https://github.com/MSFT-TKENDRICK/GitHub-ADLC/pull/17 ('Redesign the evidence report and add a feature-completeness gate', merged by MSFT-TKENDRICK on Aug 21, 2026 as commit 096ce60 into main; '18 checks passed'). Conversation: the first-round agent verdict comments are minimized ('This comment has been minimized. Sign in to view'), followed by commit 526ae21 'Fix the three findings the adversarial squad cited'. Author reply https://github.com/MSFT-TKENDRICK/GitHub-ADLC/pull/17#issuecomment-5375221935 'Addressed all three findings from the adversarial squad in 526ae21. Each one checked out against the source...' with '[high] Quadratic before/after screenshot pairing - src/adlc/report/media.py:L153-L169' and '[medium] Difference-blend comparison mode' (assets.py:L632-L638). Author reply https://github.com/MSFT-TKENDRICK/GitHub-ADLC/pull/17#issuecomment-5376054903 'All three cited findings are fixed in c8e6c65. Each was verified against source...' with '[high] security - unpinned CDN script (html.py:522)', '[high] performance' (model.py:136-141, 236) and '[high] accessibility' (assets.py:668-677). Final squad comment https://github.com/MSFT-TKENDRICK/GitHub-ADLC/pull/17#issuecomment-5376096150 'ADLC adversarial squad': security-, performance- and accessibility-adversary each 'pass 0 / 0'; 'Quorum: 2/3 blocking votes required - 0 recorded. Squad does not block.' The page was opened by URL and scrolled."
+    }
+  ],
+  "actions": [
+    "Opened pull request #17, merged after several rounds of agent review",
+    "Scrolled to the minimized first-round verdicts and the commit that fixes the three cited findings",
+    "Pointed at the author's reply: each finding checked out against the source",
+    "Read the cited findings: severity plus file and line range",
+    "Scrolled to a later round's reply: three new findings, each verified and fixed",
+    "Scrolled to the final squad comment: security, performance and accessibility adversaries pass; quorum 2/3",
+    "Scrolled to the merge: 18 checks passed"
+  ],
+  "edits": {
+    "speedChanges": [
+      ".rec/evals-review.mp4 15.95-25.2s at 1.1x",
+      ".rec/evals-review.mp4 33.0-47.6s at 1.35x",
+      ".rec/evals-review.mp4 51.6-60.4s at 1.1x",
+      ".rec/evals-review.mp4 65.13-75.2s at 1.1x"
+    ],
+    "zoom": "Static crop per segment, scaled to 1920x1160; no pixels added or altered",
+    "transitions": "0.3s crossfade between segments",
+    "pointer": "The arrow and click ring were drawn into the page by the recording script so the actions can be followed",
+    "notCaptured": "The first-round verdict tables that blocked the change are minimized as outdated; signed out, GitHub shows only 'This comment has been minimized. Sign in to view'",
+    "burnedInText": false
+  },
+  "timeline": [
+    {
+      "caption": "A real pull request, merged after several rounds of review by agents",
+      "outStart": 0.0,
+      "outEnd": 6.1,
+      "source": ".rec/evals-review.mp4",
+      "sourceStart": 1.9,
+      "sourceEnd": 8.0,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "The first round's verdicts are minimized; the next commit fixes the three findings",
+      "outStart": 5.8,
+      "outEnd": 14.21,
+      "source": ".rec/evals-review.mp4",
+      "sourceStart": 15.95,
+      "sourceEnd": 25.2,
+      "speed": 1.1,
+      "crop": {
+        "x": 32,
+        "y": 192,
+        "w": 1424,
+        "h": 860
+      }
+    },
+    {
+      "caption": "The author checked each finding against the code before fixing it",
+      "outStart": 13.91,
+      "outEnd": 19.69,
+      "source": ".rec/evals-review.mp4",
+      "sourceStart": 27.22,
+      "sourceEnd": 33.0,
+      "speed": 1,
+      "crop": {
+        "x": 32,
+        "y": 192,
+        "w": 1424,
+        "h": 860
+      }
+    },
+    {
+      "caption": "Each finding names its severity and the exact file and lines",
+      "outStart": 19.39,
+      "outEnd": 30.2,
+      "source": ".rec/evals-review.mp4",
+      "sourceStart": 33.0,
+      "sourceEnd": 47.6,
+      "speed": 1.35,
+      "crop": {
+        "x": 32,
+        "y": 192,
+        "w": 1424,
+        "h": 860
+      }
+    },
+    {
+      "caption": "A later round cited three new problems; each was verified and fixed",
+      "outStart": 29.9,
+      "outEnd": 37.9,
+      "source": ".rec/evals-review.mp4",
+      "sourceStart": 51.6,
+      "sourceEnd": 60.4,
+      "speed": 1.1,
+      "crop": {
+        "x": 32,
+        "y": 192,
+        "w": 1424,
+        "h": 860
+      }
+    },
+    {
+      "caption": "Last round: all three reviewers pass; two of three must block to stop a change",
+      "outStart": 37.6,
+      "outEnd": 46.76,
+      "source": ".rec/evals-review.mp4",
+      "sourceStart": 65.13,
+      "sourceEnd": 75.2,
+      "speed": 1.1,
+      "crop": {
+        "x": 32,
+        "y": 192,
+        "w": 1424,
+        "h": 860
+      }
+    },
+    {
+      "caption": "No reviewer blocked, so the pull request merged",
+      "outStart": 46.46,
+      "outEnd": 51.86,
+      "source": ".rec/evals-review.mp4",
+      "sourceStart": 79.6,
+      "sourceEnd": 85.0,
+      "speed": 1,
+      "crop": {
+        "x": 32,
+        "y": 192,
+        "w": 1424,
+        "h": 860
+      }
+    }
+  ],
+  "disclosure": [
+    "Screen capture of public GitHub pages, signed out, driven by a script in headless Chromium, December 11, 2026.",
+    "The pointer and click rings were drawn in so you can follow the actions.",
+    "Cut into 7 steps with crops and short crossfades. Speed changes are marked. No text was added."
+  ],
+  "limits": "Recorded signed out on December 11, 2026 at commit db82011; the pull request merged on August 21, 2026. Relative times are as of recording. The page was opened by URL and scrolled; the minimized comments were not expanded."
+}

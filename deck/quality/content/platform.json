@@ -1,0 +1,49 @@
+{
+  "id": "platform",
+  "name": "AI-driven SDLC on GitHub",
+  "version": "1.1",
+  "role": "GitHub platform architect presenting the AI-driven lifecycle on GitHub; asks 'where does this happen on GitHub, and what decides the handoff?'",
+  "question": "Does the talk teach how to run the whole software lifecycle with agents on GitHub, with evals deciding each handoff, rather than teaching one tool?",
+  "scope": "Read the opening before section 1, then each section opener and its demos. The opening must state the thesis (agents work at every lifecycle stage on GitHub; checks written before the work decide each handoff) and show a lifecycle map whose stages each name GitHub surfaces with sources. Each section must be a lifecycle stage (Plan, Build, Review, Iterate/Operate, Deliver) and must show where that stage happens on GitHub in the sample repository: the issue and its acceptance criteria, the agent's pull request, the reviewer agents' comments, the required check and ruleset, the issues that failures file. GitHub Copilot Evals is the tool for testing agents; it belongs in Review and Improve and must not carry the talk. A deck that is mostly the Copilot Evals panel, or that names lifecycle stages but demos only one tool, fails.",
+  "sources": [
+    "User feedback 2026-12-11: 'This feels more like a presentation on how to use github copilot evals instead of how to do a full AI-Driven sdlc with eval-driven development ... make this presentation more aligned with using these tools and github as a platform for an ai driven sdlc.'",
+    "Platform story merged into this talk's opening: GitHub surfaces across Plan -> Build -> Review -> Ship -> Operate; this talk adds how to compose them with checks between stages. No presenter credit.",
+    "Event brief: follow planning -> development -> test -> deploy -> operations; GitHub Enterprise, Copilot, context engineering, human oversight, agent-assisted workflows; GitHub Advanced Security is a separate session.",
+    "https://github.blog/changelog/2026-10-28-github-agentic-workflows-are-now-generally-available",
+    "https://github.blog/changelog/2026-10-28-copilot-automations-now-propose-improvements-to-themselves"
+  ],
+  "criteria": {
+    "lifecycle-coverage": [
+      "The talk follows one tool's screens; lifecycle stages are absent or only named.",
+      "Stages are named, but some have no GitHub surface or demo, or the order does not match how work flows.",
+      "Each stage is a section with the GitHub surface where it happens, shown on the sample repository, in the order work flows, and the loop returns to planning.",
+      "One real piece of work is followed across stages (issue -> agent pull request -> reviewer agents -> required check), so the audience sees the handoffs, not just the stations."
+    ],
+    "eval-integration": [
+      "Evals are absent, or the talk is about the eval tool itself.",
+      "Evals appear, but it is unclear which handoff each one decides.",
+      "Each stage names the check that decides its handoff (acceptance criteria, required check, cited review, frozen eval, ruleset), written before the work.",
+      "The talk shows a check catching something real at a handoff, and what happened next."
+    ],
+    "platform-surfaces": [
+      "Platform features are listed from marketing pages with no demo.",
+      "Some surfaces are demoed; others are claimed without a source or a screen.",
+      "Every surface named on screen has a public source and appears in a demo or real artifact from the sample repository.",
+      "The audience can map each surface to a step they could take on Monday, including the human approval points."
+    ],
+    "platform-and-practice": [
+      "Either a feature tour with no practice, or a practice with no platform.",
+      "Both appear, but the platform section and the practice sections read as two separate talks.",
+      "The opening shows what the platform offers at each stage, and each section returns to that stage with the check that decides its handoff.",
+      "One story: what GitHub offers at each stage, then how a check makes each handoff safe, on one real repository."
+    ]
+  },
+  "negative": "A deck whose opening introduces Copilot Evals, whose sections are named Measure/Gate/Grade without lifecycle stages, and whose demos are mostly the Evals panel fails lifecycle-coverage and platform-and-practice even if every recording is real.",
+  "probes": [
+    "thesis-first",
+    "stage-named",
+    "platform-demo-per-section",
+    "evals-demo-share",
+    "evals-lesson-share"
+  ]
+}

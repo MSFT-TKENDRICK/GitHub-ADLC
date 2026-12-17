@@ -1,0 +1,9 @@
+// One issue through the lifecycle on GitHub. Each stage has a verb: what the check does at that handoff.
+// waf: the Well-Architected recommendation that picks the stage's check (wafId is its claim).
+export const STEPS = [
+  {key:'plan',waf:'Better inputs',wafId:'waf-inputs',stage:'Plan',name:'Measure',gloss:'decide what done means',icon:'issue-opened',job:'Write acceptance criteria a check can decide',tool:'Issues',owner:'PM + developer',question:'What will decide that the work is done?',monday:'Rewrite one issue so a check decides each criterion.'},
+  {key:'build',waf:'Required, not advisory',wafId:'waf-required',stage:'Build',name:'Gate',gloss:'must pass to merge',icon:'shield-lock',job:'An agent\'s pull request meets required checks first',tool:'Required checks',owner:'Developer',question:'What must pass before a person looks?',monday:'Require tests on every pull request, agents included.'},
+  {key:'review',waf:'Calibrated review',wafId:'waf-floor',stage:'Review',name:'Grade',gloss:'check the checkers',icon:'beaker',job:'Grade the reviewer agents with an eval',tool:'Reviewer agents + evals',owner:'Developer',question:'Who checks the agents that review?',monday:'Write four eval tasks for one reviewer agent.'},
+  {key:'ship',waf:'Same gates, no bypass',wafId:'waf-agents',stage:'Ship',name:'Ship',gloss:'required to merge',icon:'rocket',job:'A ruleset lets the checks decide the merge',tool:'Rulesets',owner:'Repo admin',question:'Where is the merge decided?',monday:'Add a ruleset; keep required workflows unfiltered.'},
+  {key:'operate',waf:'Detect as fast as you ship',wafId:'waf-detect',stage:'Operate',name:'Improve',gloss:'change one thing',icon:'sync',job:'Turn failures into briefs; change one thing, rerun',tool:'Agentic workflows + evals',owner:'Developer',question:'How does the system get better?',monday:'Give agent-filed issues an owner; freeze the eval.'},
+]

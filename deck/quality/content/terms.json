@@ -1,0 +1,174 @@
+{
+  "known": [
+    "pull request",
+    "PR",
+    "CI",
+    "CI/CD",
+    "test",
+    "commit",
+    "merge",
+    "branch",
+    "GitHub",
+    "GitHub Actions",
+    "VS Code",
+    "Copilot",
+    "GitHub Copilot",
+    "repository",
+    "AI agent",
+    "workflow",
+    "code review"
+  ],
+  "defineBeforeUse": [
+    {
+      "term": "eval",
+      "pattern": "\\bevals?\\b"
+    },
+    {
+      "term": "rubric",
+      "pattern": "\\brubrics?\\b"
+    },
+    {
+      "term": "grader",
+      "pattern": "\\bgraders?\\b"
+    },
+    {
+      "term": "gate",
+      "pattern": "\\b(?:quality |release |merge )?gates?\\b"
+    },
+    {
+      "term": "hill-climbing",
+      "pattern": "\\bhill[- ]climb\\w*"
+    },
+    {
+      "term": "Vally",
+      "pattern": "\\bVally\\b"
+    },
+    {
+      "term": "GitHub Copilot Evals",
+      "pattern": "\\bCopilot Evals\\b"
+    },
+    {
+      "term": "custom agent",
+      "pattern": "\\bcustom agents?\\b"
+    },
+    {
+      "term": "baseline",
+      "pattern": "\\bbaselines?\\b"
+    },
+    {
+      "term": "protected case",
+      "pattern": "\\bprotected (?:case|change|PR)s?\\b"
+    },
+    {
+      "term": "trial",
+      "pattern": "\\btrials?\\b"
+    },
+    {
+      "term": "trajectory",
+      "pattern": "\\btrajector(?:y|ies)\\b"
+    },
+    {
+      "term": "stimulus",
+      "pattern": "\\bstim(?:ulus|uli)\\b"
+    },
+    {
+      "term": "holdout",
+      "pattern": "\\bhold-?outs?\\b"
+    },
+    {
+      "term": "quorum",
+      "pattern": "\\bquorum\\b"
+    },
+    {
+      "term": "task graph",
+      "pattern": "\\btask graphs?\\b"
+    },
+    {
+      "term": "write set",
+      "pattern": "\\bwrite[- ]sets?\\b"
+    },
+    {
+      "term": "fake runner",
+      "pattern": "\\bfake runner\\b"
+    },
+    {
+      "term": "SHA",
+      "pattern": "\\bSHAs?\\b"
+    },
+    {
+      "term": "DORA",
+      "pattern": "\\bDORA\\b"
+    },
+    {
+      "term": "lead time",
+      "pattern": "\\blead time\\b"
+    },
+    {
+      "term": "change failure rate",
+      "pattern": "\\bchange fail(?:ure)? rate\\b"
+    },
+    {
+      "term": "agentic workflow",
+      "pattern": "\\bagentic workflows?\\b|\\bgh-aw\\b"
+    },
+    {
+      "term": "GitHub-ADLC",
+      "pattern": "\\bADLC\\b"
+    },
+    {
+      "term": "squad",
+      "pattern": "\\bsquads?\\b"
+    },
+    {
+      "term": "false alarm",
+      "pattern": "\\bfalse (?:alarm|positive|block)s?\\b"
+    },
+    {
+      "term": "miss",
+      "pattern": "\\bfalse negatives?\\b"
+    },
+    {
+      "term": "Well-Architected Framework",
+      "pattern": "\\bWell-Architected\\b"
+    },
+    {
+      "term": "pillar",
+      "pattern": "\\bpillars?\\b"
+    },
+    {
+      "term": "suite",
+      "pattern": "\\bsuites?\\b"
+    },
+    {
+      "term": "ruleset",
+      "pattern": "\\brulesets?\\b"
+    }
+  ],
+  "opaque": [
+    {
+      "name": "task id",
+      "pattern": "\\bT\\d{3}\\b"
+    },
+    {
+      "name": "requirement code",
+      "pattern": "\\b[A-Z]{1,4}\\d+-[A-Z]{1,4}\\d+\\b"
+    },
+    {
+      "name": "hash",
+      "pattern": "\\b(?=[0-9a-f]*\\d)(?=[0-9a-f]*[a-f])[0-9a-f]{7,40}\\b"
+    },
+    {
+      "name": "short run id",
+      "pattern": "\\bddc9\\b|\\b\\d{4}-\\d{2}-\\d{2}-[0-9a-f]{4,}\\b"
+    },
+    {
+      "name": "bare PR or issue number",
+      "pattern": "(?:\\bPR\\s*#?\\d+|(?:^|\\s)#\\d{1,5}\\b)",
+      "exemptInRef": true
+    },
+    {
+      "name": "snake_case status token",
+      "pattern": "\\b[a-z]+_[a-z]+(?:_[a-z]+)*\\b(?!\\.[a-z])"
+    }
+  ]
+}

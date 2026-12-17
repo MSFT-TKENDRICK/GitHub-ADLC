@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "reportId": "evals",
+  "repository": "MSFT-TKENDRICK/GitHub-ADLC",
+  "workflowRunId": 48717328818,
+  "workflowRunAttempt": 1,
+  "sourceJob": "evals",
+  "selection": "8e310f621500d16a462488ece13f747311e7f51c043fc29a1b82523bd99fa7f4",
+  "suite": "merge-gate",
+  "command": "run",
+  "outcome": "passed",
+  "completeness": "complete",
+  "revision": "ed226e186f1b4971172b927b3a1728828ad69c8f",
+  "category": "none",
+  "code": "native-verdict-passed",
+  "executed": 4,
+  "passed": 1,
+  "failed": 0,
+  "turns": 20,
+  "durationMs": 50925,
+  "tokens": {
+    "input": 208242,
+    "output": 6384,
+    "total": 214626
+  },
+  "engine": {
+    "version": "0.22.0",
+    "sha256": "9cef502741205a5579a22f23fab94acc0b6a93e5b0a5c9155700752b402227c7",
+    "dependencySha256": "8b28c7e53dd2f9cc72e0ea5d1d9e886652ee7ed4d395f8132bce51c120457604",
+    "lockSha256": "3df29c26c4d72e13d857c1e5c28286c9bf8f1065a433185aa028d7bab249529e"
+  },
+  "nativeRunId": "20e5ad0f-e6fc-4a26-bb6c-d18e4ed36823",
+  "groups": [
+    {
+      "identity": "3f785f8ac9481bf73b98b03b390d34cd4cb4aab41edc6b6b28067ce8a6ca8b01",
+      "name": "security-adversary-review",
+      "passed": true,
+      "trials": 4,
+      "stimuliRun": 4,
+      "stimuliTotal": 4,
+      "skipped": 0,
+      "turns": 20,
+      "durationMs": 50925,
+      "tokens": {
+        "input": 208242,
+        "output": 6384,
+        "total": 214626
+      }
+    }
+  ]
+}

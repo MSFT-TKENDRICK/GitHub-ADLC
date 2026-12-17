@@ -1,0 +1,153 @@
+{
+  "id": "github-build",
+  "title": "Build: Copilot takes the brief and opens a draft pull request",
+  "captureMethod": "playwright-headless-chromium-devtools-screencast",
+  "app": "github.com in headless Chromium, signed out (public pages)",
+  "pill": "Recorded on GitHub",
+  "repository": "MSFT-TKENDRICK/GitHub-ADLC",
+  "commit": "826bf7892c1e70ecf885da319b5c31ef0143f402",
+  "pullRequest": 60,
+  "capturedAt": "2026-12-11T11:10:29.141000Z",
+  "durationSec": 84.57,
+  "captures": [
+    {
+      "capture": "build",
+      "rawRecording": ".rec/evals-build.mp4",
+      "startedAt": "2026-12-11T11:10:24.881Z",
+      "app": "github.com in headless Chromium, signed out (public pages)",
+      "headAtStart": "826bf7892c1e70ecf885da319b5c31ef0143f402",
+      "workspace": "github.com/MSFT-TKENDRICK/GitHub-ADLC, issue #58 and pull request #60, signed out",
+      "note": "https://github.com/MSFT-TKENDRICK/GitHub-ADLC/issues/58 (timeline: MSFT-TKENDRICK assigned Copilot and MSFT-TKENDRICK at 10:49:15Z; Copilot linked draft pull request #60 'Seed feedback successors from the reviewed commit'). https://github.com/MSFT-TKENDRICK/GitHub-ADLC/pull/60 (draft, opened 10:49:23Z, body ends 'Fixes #58'; timeline: Copilot started work and finished work on behalf of MSFT-TKENDRICK). https://github.com/MSFT-TKENDRICK/GitHub-ADLC/pull/60/commits (e2c020c 'Initial plan', no file changes; 6e6068a and e331bca, each 'MSFT-TKENDRICK and Copilot authored', Co-authored-by copilot-swe-agent[bot]). https://github.com/MSFT-TKENDRICK/GitHub-ADLC/pull/60/files (3 files, +38 -3: src/adlc/runs.py, src/adlc/stages/feedback.py, tests/l11_feedback/test_apply.py; none under .github/). https://github.com/MSFT-TKENDRICK/GitHub-ADLC/actions?query=branch%3Acopilot%2Fadlc-fix-successor-run-creation (13 runs: 12 pull_request runs of ADLC adversarial review, ADLC evidence review, ADLC feature completeness and Evals, 3 pushes each, all 'Action required'; plus 'Running Copilot cloud agent', succeeded). https://github.com/MSFT-TKENDRICK/GitHub-ADLC/actions/runs/48767716128 (ADLC evidence review #74, head e331bca: Status 'Action required', 'This workflow is awaiting approval from a maintainer in #60'). Recorded about 25 minutes after the pull request opened, before anyone approved the runs. The click on the issue's link to #60 opened GitHub's hover card but had not navigated after 5 s, so the script opened that link's own URL; the other pages were reached by clicking."
+    }
+  ],
+  "actions": [
+    "Opened issue #58 and scrolled to its timeline: assigned to Copilot; Copilot linked pull request #60",
+    "Opened pull request #60 (draft): its description, ending 'Fixes #58'",
+    "Scrolled its timeline: Copilot started work and finished work on behalf of MSFT-TKENDRICK",
+    "Opened the Commits tab: two of the three commits are authored by MSFT-TKENDRICK and Copilot",
+    "Opened the Files changed tab: src/adlc/runs.py, src/adlc/stages/feedback.py, tests/l11_feedback/test_apply.py",
+    "Opened the Actions runs for the pull request's branch: each pull request run says Action required",
+    "Opened one run (ADLC evidence review #74): awaiting approval from a maintainer"
+  ],
+  "edits": {
+    "speedChanges": [],
+    "zoom": "Static crop per segment, scaled to 1920x1160; no pixels added or altered",
+    "transitions": "0.3s crossfade between segments",
+    "pointer": "The arrow and click ring were drawn into the page by the recording script so the actions can be followed",
+    "notCaptured": "Pages that need sign-in: the Copilot session log (View session), job logs, and the approval button",
+    "burnedInText": false
+  },
+  "timeline": [
+    {
+      "caption": "The brief was assigned to Copilot, and Copilot linked a pull request",
+      "outStart": 0.0,
+      "outEnd": 9.14,
+      "source": ".rec/evals-build.mp4",
+      "sourceStart": 4.26,
+      "sourceEnd": 13.4,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Copilot's draft pull request: what it changes, and the issue it fixes",
+      "outStart": 8.84,
+      "outEnd": 25.0,
+      "source": ".rec/evals-build.mp4",
+      "sourceStart": 19.1,
+      "sourceEnd": 35.26,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Copilot started and finished the work on the owner's behalf",
+      "outStart": 24.7,
+      "outEnd": 38.48,
+      "source": ".rec/evals-build.mp4",
+      "sourceStart": 35.26,
+      "sourceEnd": 49.04,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Its code commits name Copilot as co-author",
+      "outStart": 38.18,
+      "outEnd": 46.84,
+      "source": ".rec/evals-build.mp4",
+      "sourceStart": 49.04,
+      "sourceEnd": 57.7,
+      "speed": 1,
+      "crop": {
+        "x": 80,
+        "y": 560,
+        "w": 1180,
+        "h": 712
+      }
+    },
+    {
+      "caption": "Three files changed, in the source and the tests; nothing under .github",
+      "outStart": 46.54,
+      "outEnd": 60.24,
+      "source": ".rec/evals-build.mp4",
+      "sourceStart": 57.75,
+      "sourceEnd": 71.45,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 464,
+        "w": 1340,
+        "h": 810
+      }
+    },
+    {
+      "caption": "Its checks have not run yet: each one says action required",
+      "outStart": 59.94,
+      "outEnd": 77.34,
+      "source": ".rec/evals-build.mp4",
+      "sourceStart": 72.3,
+      "sourceEnd": 89.7,
+      "speed": 1,
+      "crop": {
+        "x": 600,
+        "y": 144,
+        "w": 1480,
+        "h": 894
+      }
+    },
+    {
+      "caption": "Each run waits for a maintainer to approve it",
+      "outStart": 77.04,
+      "outEnd": 84.54,
+      "source": ".rec/evals-build.mp4",
+      "sourceStart": 89.75,
+      "sourceEnd": 97.25,
+      "speed": 1,
+      "crop": {
+        "x": 40,
+        "y": 144,
+        "w": 1640,
+        "h": 990
+      }
+    }
+  ],
+  "disclosure": [
+    "Screen capture of public GitHub pages, signed out, driven by a script in headless Chromium, December 11, 2026.",
+    "The pointer and click rings were drawn in so you can follow the actions.",
+    "Cut into 7 steps with crops and short crossfades. Speed changes are marked. No text was added."
+  ],
+  "limits": "Recorded signed out on December 11, 2026, about 25 minutes after Copilot opened the pull request and before a maintainer approved its workflow runs, so none of its checks had run. Relative times are as of recording. GitHub lists the person who assigned the issue as the pull request's author; Copilot is co-author of the code commits. Signed out, the Copilot session log and job logs are not shown."
+}

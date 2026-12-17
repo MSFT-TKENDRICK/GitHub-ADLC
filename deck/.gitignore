@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.slidev/
+*.log
+exports/
+
+# raw screen captures and audit run outputs
+.rec/
+quality/content/runs/
