@@ -6,7 +6,7 @@
 //  - every capture was made in the Copilot Evals panel or on public github.com pages (not a repo CLI or editor)
 //  - each capture's starting HEAD is the clip's commit or an ancestor of it; a capture made elsewhere must name the
 //    files it showed, and those files must have the clip commit's Git blob IDs in the demo clone
-//  - the Grade slide's eval excerpt (data/security-adversary.eval.yaml) is the pinned commit's file, byte for byte
+//  - the Grade slide's eval excerpt (data/security-adversary.pinned.yaml) is the pinned commit's file, byte for byte
 //  - the drawn-in pointer and the cut are disclosed; chapters are contiguous (0.3 s crossfades); every speed change
 //    is disclosed; no text was burned into the footage; ffprobe's measured duration matches the manifest
 // Raw captures (.rec/*.mp4) are checked when present; they are not committed.
@@ -114,13 +114,13 @@ if (onGitHub.length < MIN_GITHUB) errors.push(`only ${onGitHub.length} clip(s) r
 if (!ffprobe) console.warn('ffprobe not found: video durations were not measured')
 
 // The eval excerpt on the Grade slide is imported from this vendored copy; it must be the pinned commit's file, byte for byte.
-const EVAL_SRC = 'evals/security-adversary/security-adversary.eval.yaml', EVAL_COPY = join(root, 'data', 'security-adversary.eval.yaml')
+const EVAL_SRC = 'evals/security-adversary/security-adversary.eval.yaml', EVAL_COPY = join(root, 'data', 'security-adversary.pinned.yaml')
 if (!existsSync(EVAL_COPY)) fail('eval excerpt', `missing ${EVAL_COPY}`)
 else if (demo) {
   let same = false
   try { same = git('hash-object', '--', EVAL_COPY) === git('rev-parse', `${COMMIT}:${EVAL_SRC}`) } catch {}
-  if (!same) fail('eval excerpt', `data/security-adversary.eval.yaml differs from ${EVAL_SRC} at ${COMMIT.slice(0, 7)}`)
-  else console.log(`eval excerpt: data/security-adversary.eval.yaml is ${EVAL_SRC} at ${COMMIT.slice(0, 7)}`)
+  if (!same) fail('eval excerpt', `data/security-adversary.pinned.yaml differs from ${EVAL_SRC} at ${COMMIT.slice(0, 7)}`)
+  else console.log(`eval excerpt: data/security-adversary.pinned.yaml is ${EVAL_SRC} at ${COMMIT.slice(0, 7)}`)
 }
 if (errors.length) { console.error(errors.map(e => `ERROR ${e}`).join('\n')); process.exit(1) }
 console.log(`recordings: ${IDS.length} clips verified, ${onGitHub.length} on github.com, ${IDS.length - onGitHub.length} in Copilot Evals (pinned to ${COMMIT.slice(0, 7)})`)

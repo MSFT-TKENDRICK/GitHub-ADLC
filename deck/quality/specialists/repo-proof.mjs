@@ -53,8 +53,8 @@ async function pinned(root, dir) {
       return { lines:`L${a}-L${z}`, symbol, url:`${web}/blob/${pin}/${path}#L${a}-L${z}` }
     }) }
   }))
-  const vendored = await readFile(join(root, 'data', 'security-adversary.eval.yaml'))
-  need(gitBlob(vendored) === files[0].blob, 'data/security-adversary.eval.yaml is not the pinned eval file')
+  const vendored = await readFile(join(root, 'data', 'security-adversary.pinned.yaml'))
+  need(gitBlob(vendored) === files[0].blob, 'data/security-adversary.pinned.yaml is not the pinned eval file')
   const before = (await show(dir, `${fix}^`, agentPath)).toString().split(/\r?\n/)[7], after = (await show(dir, fix, agentPath)).toString().split(/\r?\n/)[7]
   need(before === "tools: ['read', 'search']" && after === "tools: ['read', 'search', 'edit']", `Agent change at ${fix.slice(0,7)} is not the one-line tools change`)
   const ancestry = (await run_('git', ['-C', dir, 'merge-base', '--is-ancestor', fix, pin]).then(() => true, () => false))
@@ -148,7 +148,7 @@ async function joined(root) {
 
 // Every number the deck prints about the run or the eval matches its source.
 async function numbers(root, report) {
-  const g = report.groups?.[0], evalText = (await readFile(join(root, 'data', 'security-adversary.eval.yaml'), 'utf8')).replace(/\r\n/g, '\n')
+  const g = report.groups?.[0], evalText = (await readFile(join(root, 'data', 'security-adversary.pinned.yaml'), 'utf8')).replace(/\r\n/g, '\n')
   const stimuli = evalText.split(/\n  - name: /).slice(1).map(s => ({ name:s.split('\n')[0].trim(), graders:(s.match(/\n      - type: /g) ?? []).length,
     blocks:/verdict-is-block/.test(s) }))
   const risky = stimuli.filter(s => s.name.startsWith('risky-')), safe_ = stimuli.filter(s => s.name.startsWith('safe-'))

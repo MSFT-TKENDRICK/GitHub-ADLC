@@ -2,7 +2,8 @@
 // Two of the first task's four checks, straight from the eval file in the pull request. Each click points at one clause.
 import {computed} from 'vue'
 import {useSlideContext} from '@slidev/client'
-import SRC from '../data/security-adversary.eval.yaml?raw'
+// Not named *.eval.yaml: the repo's Vally lint scans the whole checkout and would treat this copy as an eval.
+import SRC from '../data/security-adversary.pinned.yaml?raw'
 const {$clicks}=useSlideContext()
 const c=computed(()=>Math.min(3,Number($clicks.value)||0))
 const FILE='evals/security-adversary/security-adversary.eval.yaml'
