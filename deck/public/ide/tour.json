@@ -1,0 +1,136 @@
+{
+  "id": "github-tour",
+  "title": "Tour: one repository, the whole loop",
+  "captureMethod": "playwright-headless-chromium-devtools-screencast",
+  "app": "github.com in headless Chromium, signed out (public pages)",
+  "pill": "Recorded on GitHub",
+  "repository": "MSFT-TKENDRICK/GitHub-ADLC",
+  "commit": "db82011ca4c7e713402edabed4ca906e99d6aacd",
+  "capturedAt": "2026-12-11T11:48:31.855000Z",
+  "durationSec": 58.2,
+  "captures": [
+    {
+      "capture": "tour",
+      "rawRecording": ".rec/evals-tour.mp4",
+      "startedAt": "2026-12-11T11:48:31.175Z",
+      "app": "github.com in headless Chromium, signed out (public pages)",
+      "headAtStart": "db82011ca4c7e713402edabed4ca906e99d6aacd",
+      "workspace": "github.com/MSFT-TKENDRICK/GitHub-ADLC, default branch main at db82011, signed out",
+      "note": "https://github.com/MSFT-TKENDRICK/GitHub-ADLC (repository home: latest commit db82011 'Merge pull request #61'). https://github.com/MSFT-TKENDRICK/GitHub-ADLC/tree/main/.github (folders agents, aw, workflows). https://github.com/MSFT-TKENDRICK/GitHub-ADLC/tree/main/.github/agents (7 files: accessibility-, performance- and security-adversary.agent.md, the adversarial review squad; completeness-, grounding-, relevance- and requirements-auditor.agent.md, the evidence review and feature completeness squads). https://github.com/MSFT-TKENDRICK/GitHub-ADLC/blob/main/.github/agents/security-adversary.agent.md (rendered front matter: name, description, model gpt-5, tools read/search/edit; first paragraph 'You are not a code reviewer...'). https://github.com/MSFT-TKENDRICK/GitHub-ADLC/tree/main/.github/workflows (14 files: adlc-adversarial, adlc-autoresearch, adlc-evidence-review, adlc-feature-completeness and adlc-intake as .md plus compiled .lock.yml; adlc-feedback.yml, adlc.yml, evals.yml, tests.yml). https://github.com/MSFT-TKENDRICK/GitHub-ADLC/blob/main/.github/workflows/adlc-adversarial.md?plain=1 (lines 12-16 'on: pull_request: types: [opened, synchronize, reopened, ready_for_review]'; lines 31-33 'engine: id: copilot', 'model: gpt-5'). https://github.com/MSFT-TKENDRICK/GitHub-ADLC/issues (16 open; #62 opened by MSFT-TKENDRICK; #58 '[adlc:brief] ...' and #54 '[aw] ADLC autoresearch hit engine rate limit (HTTP 429)' opened by github-actions). The .github folder, the agents folder and the security agent were opened by clicking; the workflows folder, the workflow's code view and the Issues list were opened by URL."
+    }
+  ],
+  "actions": [
+    "Opened the repository home and clicked the .github folder: agents, aw, workflows",
+    "Opened .github/agents: three adversary agents (security, performance, accessibility) and four auditors",
+    "Opened security-adversary.agent.md: its front matter (description, model, tools) and its first rule",
+    "Opened .github/workflows: five agentic workflows as Markdown, each with its compiled .lock.yml, plus evals.yml and tests.yml",
+    "Opened adlc-adversarial.md as code: on pull_request; engine id copilot",
+    "Opened the Issues list: issues opened by github-actions, labelled adlc:brief and agentic-workflows"
+  ],
+  "edits": {
+    "speedChanges": [],
+    "zoom": "Static crop per segment, scaled to 1920x1160; no pixels added or altered",
+    "transitions": "0.3s crossfade between segments",
+    "pointer": "The arrow and click ring were drawn into the page by the recording script so the actions can be followed",
+    "notCaptured": "Nothing ran during this clip: it shows files and issues as they stood, not a workflow run",
+    "burnedInText": false
+  },
+  "timeline": [
+    {
+      "caption": "One public repository: the code, plus the agents and workflows that work on it",
+      "outStart": 0.0,
+      "outEnd": 12.92,
+      "source": ".rec/evals-tour.mp4",
+      "sourceStart": 0.68,
+      "sourceEnd": 13.6,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Seven custom agents: three attack each change, four audit its evidence",
+      "outStart": 12.62,
+      "outEnd": 23.96,
+      "source": ".rec/evals-tour.mp4",
+      "sourceStart": 19.21,
+      "sourceEnd": 30.55,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Each agent is a Markdown file: its role, its tools, its rules",
+      "outStart": 23.66,
+      "outEnd": 31.26,
+      "source": ".rec/evals-tour.mp4",
+      "sourceStart": 34.6,
+      "sourceEnd": 42.2,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Agentic workflows are written in Markdown, then compiled into Actions YAML",
+      "outStart": 30.96,
+      "outEnd": 43.22,
+      "source": ".rec/evals-tour.mp4",
+      "sourceStart": 48.54,
+      "sourceEnd": 60.8,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "This one runs on every pull request, with Copilot as its engine",
+      "outStart": 42.92,
+      "outEnd": 51.55,
+      "source": ".rec/evals-tour.mp4",
+      "sourceStart": 66.37,
+      "sourceEnd": 75.0,
+      "speed": 1,
+      "crop": {
+        "x": 660,
+        "y": 254,
+        "w": 1460,
+        "h": 882
+      }
+    },
+    {
+      "caption": "The workflows open issues too: a brief for the next change, and failure reports",
+      "outStart": 51.25,
+      "outEnd": 58.19,
+      "source": ".rec/evals-tour.mp4",
+      "sourceStart": 78.86,
+      "sourceEnd": 85.8,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    }
+  ],
+  "disclosure": [
+    "Screen capture of public GitHub pages, signed out, driven by a script in headless Chromium, December 11, 2026.",
+    "The pointer and click rings were drawn in so you can follow the actions.",
+    "Cut into 6 steps with crops and short crossfades. Speed changes are marked. No text was added."
+  ],
+  "limits": "Recorded signed out on December 11, 2026 at commit db82011. Relative times are as of recording. The workflows folder, the workflow file and the Issues list were opened by URL rather than by clicking."
+}

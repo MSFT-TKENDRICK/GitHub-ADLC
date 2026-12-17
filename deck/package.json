@@ -1,0 +1,25 @@
+{
+  "name": "adlc-deck",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AI-driven SDLC with eval-driven delivery on GitHub",
+  "type": "module",
+  "scripts": {
+    "dev": "slidev --port 3030",
+    "build": "slidev build --base ./",
+    "serve": "node tools/serve-dist.mjs 43192 dist",
+    "test:ui": "node tools/test-interactions.mjs http://127.0.0.1:43192/",
+    "check": "node tools/check-claims.mjs && node tools/check-repo-demos.mjs && node tools/check-motion.mjs",
+    "check:live": "node quality/specialists/repo-proof.mjs",
+    "export:frames": "node tools/export/capture.mjs http://127.0.0.1:43192/ exports/frames",
+    "export:pptx": "python tools/export/build-pptx.py exports/frames \"exports/AI-driven SDLC - eval-driven delivery.pptx\""
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.0.0",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "markdown-it": "14.3.3",
+    "playwright-chromium": "^1.50.0"
+  }
+}

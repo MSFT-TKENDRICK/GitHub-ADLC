@@ -1,0 +1,42 @@
+{
+  "id": "flow",
+  "name": "Instructional flow",
+  "version": "1.0",
+  "role": "Instructional designer for technical learning and development",
+  "question": "Does the session state one learning objective first and then teach each section as statement, rationale, demonstration and check?",
+  "scope": "Read the deck in order. Find the single learning objective on the opening slides and confirm every section serves it. Inside each section, identify the statement (the claim the section makes), the rationale (why it matters, shown with a visual), the demonstration (a real recording) and a check for understanding (a question the audience answers before the reveal). Flag sections that start with tooling, skip the rationale, or demonstrate something the statement never claimed. Confirm the close asks learners to apply the method to their own repository.",
+  "sources": [
+    "Merrill (2002), First principles of instruction: problem-centred, activation, demonstration, application, integration",
+    "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+    "https://www.cmu.edu/teaching/assessment/basics/alignment.html",
+    "User feedback 2026-12-07: 'start with a statement. Explain the rationale. Then demonstrate it.'"
+  ],
+  "criteria": {
+    "objective-first": [
+      "No learning objective on screen.",
+      "Objective is a topic list or appears after the first section starts.",
+      "One audience-facing objective appears on the opening slides, phrased as what attendees will be able to do.",
+      "The closing slide returns to the same objective and asks attendees to apply it to their own repository."
+    ],
+    "statement-rationale-demo": [
+      "Sections open with tools, code or detail before a claim.",
+      "Some sections follow the pattern; others skip the rationale or the demonstration.",
+      "Every section runs statement, then rationale with a visual, then a real demonstration, then a check.",
+      "Each demonstration proves exactly the statement it follows, and the check asks the audience to apply it to a new case."
+    ],
+    "single-thread": [
+      "Sections use unrelated examples and the audience must keep switching context.",
+      "A main example exists but several slides detour into separate cases.",
+      "One running example (the repository's AI security reviewer) carries the whole session.",
+      "Each section changes one thing about that running example, so progress is visible from start to finish."
+    ],
+    "pacing": [
+      "Section budgets are missing or exceed forty minutes.",
+      "Budgets add up but one section crowds out practice.",
+      "Budgets add to forty minutes with time for each demonstration and check.",
+      "Cut paths are named so the presenter can recover two minutes without losing a section's demonstration."
+    ]
+  },
+  "negative": "A section titled 'Verify the handoff' that opens with a policy code panel, then switches to a second repository run, then to a reviewer rubric, fails statement-rationale-demo and single-thread.",
+  "probes": ["objective-on-opening", "section-beats", "time-budget"]
+}

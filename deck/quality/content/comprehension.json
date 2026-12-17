@@ -1,0 +1,43 @@
+{
+  "id": "comprehension",
+  "name": "First-time comprehension",
+  "version": "1.0",
+  "role": "Plain-language editor reading as two first-time attendees: a developer who knows pull requests, CI and tests but has never seen GitHub-ADLC, and a project manager who owns release risk but does not read code",
+  "question": "Can a first-time attendee tell, within five seconds and without the presenter, what each slide shows and why it matters?",
+  "scope": "Read every slide and click state cold, in order, without speaker notes. List every identifier, acronym, file name, command, number and product term a slide shows. Mark each one as audience-known (pull request, CI, test, commit, merge, GitHub, GitHub Actions, VS Code, Copilot), defined on screen at or before first use, or undefined. Any internal ID (task IDs, run IDs, commit hashes, requirement codes, PR numbers shown without a plain-words description) is a defect unless the slide teaches what it is. Ask of every slide: what is this a picture of, is it real or illustrative, and what should I conclude?",
+  "sources": [
+    "https://www.plainlanguage.gov/guidelines/words/minimize-abbreviations/",
+    "https://www.nngroup.com/articles/plain-language-experts/",
+    "https://www.assertion-evidence.com/",
+    "Mayer, Multimedia Learning (3rd ed., 2020): coherence, signaling and pre-training principles",
+    "User feedback 2026-12-10: 'T001, T002 and T003 ... zero context about what those are, whether they're real or fake'"
+  ],
+  "criteria": {
+    "no-opaque-identifiers": [
+      "Slides show internal codes, hashes, run IDs or task IDs the audience cannot decode.",
+      "Opaque codes appear but a caption hints at them, or they only appear in a recording without callout.",
+      "No visible internal code; repository artifacts are named in plain words (for example 'the security reviewer agent').",
+      "Where a real identifier is essential (a file the audience will open), it is introduced with what it is and why it matters, then reused consistently."
+    ],
+    "terms-defined-before-use": [
+      "Core terms (eval, rubric, gate, hill-climb, Vally) are used before or without definition.",
+      "Terms are defined only in speaker notes, a glossary appendix or a hidden panel.",
+      "Every non-audience-known term is defined on screen in one short plain sentence at or before first use, and the deck keeps one name per concept.",
+      "Definitions are paired with a concrete example the audience has already seen, and new terms are introduced one at a time."
+    ],
+    "real-versus-illustrative": [
+      "An attendee cannot tell whether a chart, number or artifact is real, simulated or hypothetical.",
+      "The distinction is only in fine print or speaker notes.",
+      "Every chart, number and artifact says plainly whether it is a real run, real repository content or an illustration.",
+      "Real results name where they came from (repository, tool, date) in words a PM understands."
+    ],
+    "five-second-gist": [
+      "Most slides need the presenter to explain what the visual is.",
+      "The headline states a topic, not a claim, or the visual and headline disagree.",
+      "Each headline is a full-sentence claim and the visual is evidence for it; an unaided attendee can say the point in one sentence.",
+      "The point survives a glance test from the back of the room: one focal visual, obvious reading order and a labelled takeaway."
+    ]
+  },
+  "negative": "A build slide that says 'T001 and T002 can start together. T003 cannot.' fails even if every word is accurate: an attendee does not know what T001 is, whether it is real, or why they should care.",
+  "probes": ["no-opaque-ids", "terms-defined", "real-or-illustrative-labels"]
+}

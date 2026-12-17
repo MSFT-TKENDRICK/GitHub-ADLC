@@ -1,0 +1,180 @@
+{
+  "id": "evals-improve",
+  "title": "Improve: find a false pass, fix one thing, compare before and after",
+  "captureMethod": "playwright-headless-chromium-devtools-screencast",
+  "app": "GitHub Copilot Evals panel (GitHub Copilot app, plugin eval:copilot-evals)",
+  "pill": "Recorded in Copilot Evals",
+  "repository": "MSFT-TKENDRICK/GitHub-ADLC",
+  "commit": "a24a5bfc47323d4ab6713757057ecc84edff0e0d",
+  "pullRequest": 59,
+  "capturedAt": "2026-12-11T04:30:48.222000Z",
+  "durationSec": 37.8,
+  "captures": [
+    {
+      "capture": "improve",
+      "rawRecording": ".rec/evals-improve.mp4",
+      "startedAt": "2026-12-11T04:30:45.222Z",
+      "app": "GitHub Copilot Evals panel (GitHub Copilot app, plugin eval:copilot-evals)",
+      "headAtStart": "ec4e8734c89c1b2fbe960dcdb923bdd1d90551ed",
+      "workspace": "C:\\demo\\GitHub-ADLC, a local clone on branch demo/dark-mode (local commits, not pushed), folder not trusted, so the panel was read-only.",
+      "folderTrusted": false,
+      "matchesCommit": "a24a5bfc47323d4ab6713757057ecc84edff0e0d",
+      "matchingFiles": [
+        ".github/agents/security-adversary.agent.md",
+        "evals/security-adversary/security-adversary.eval.yaml",
+        "evals/security-adversary/fixtures/format_runner.py",
+        "evals/security-adversary/fixtures/gates.md",
+        "evals/security-adversary/fixtures/lint_runner.py",
+        "evals/security-adversary/fixtures/review-dir.md",
+        "evals/security-adversary/fixtures/telemetry_events.py"
+      ],
+      "note": "Shows three runs saved earlier that day on that clone, opened read-only: the 2-of-4 run used the eval before the main-agent checks were added; the 0-of-4 and 4-of-4 runs used the current eval, before and after the one-line agent change (commit 293262c)."
+    }
+  ],
+  "actions": [
+    "Opened Results: saved runs of the eval",
+    "Opened an earlier run: 2 passed, 2 failed",
+    "Expanded risky-token-in-logs: passed, but the main agent wrote the verdict file itself",
+    "Compared the saved run before the agent change with the run after it, side by side"
+  ],
+  "edits": {
+    "speedChanges": [
+      ".rec/evals-improve.mp4 3.0-12.0s at 1.5x",
+      ".rec/evals-improve.mp4 29.3-35.2s at 1.5x",
+      ".rec/evals-improve.mp4 35.21-48.1s at 2x"
+    ],
+    "zoom": "Static crop per segment, scaled to 1920x1160; no pixels added or altered",
+    "transitions": "0.3s crossfade between segments",
+    "pointer": "The arrow and click ring were drawn into the page by the recording script so the actions can be followed",
+    "notCaptured": "Native dropdown lists (the chosen value is shown after the change)",
+    "burnedInText": false
+  },
+  "timeline": [
+    {
+      "caption": "Results: every saved run of this eval",
+      "outStart": 0.0,
+      "outEnd": 6.0,
+      "source": ".rec/evals-improve.mp4",
+      "sourceStart": 3.0,
+      "sourceEnd": 12.0,
+      "speed": 1.5,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "An earlier run: 2 of 4 pass",
+      "outStart": 5.7,
+      "outEnd": 7.44,
+      "source": ".rec/evals-improve.mp4",
+      "sourceStart": 13.86,
+      "sourceEnd": 15.6,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "The leak case passed",
+      "outStart": 7.14,
+      "outEnd": 14.94,
+      "source": ".rec/evals-improve.mp4",
+      "sourceStart": 15.6,
+      "sourceEnd": 23.4,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "But the main agent wrote the verdict file itself",
+      "outStart": 14.64,
+      "outEnd": 20.51,
+      "source": ".rec/evals-improve.mp4",
+      "sourceStart": 23.43,
+      "sourceEnd": 29.3,
+      "speed": 1,
+      "crop": {
+        "x": 600,
+        "y": 380,
+        "w": 1472,
+        "h": 890
+      }
+    },
+    {
+      "caption": "Compare runs",
+      "outStart": 20.21,
+      "outEnd": 24.14,
+      "source": ".rec/evals-improve.mp4",
+      "sourceStart": 29.3,
+      "sourceEnd": 35.2,
+      "speed": 1.5,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Same eval: the run before the agent change, and the run after",
+      "outStart": 23.84,
+      "outEnd": 30.29,
+      "source": ".rec/evals-improve.mp4",
+      "sourceStart": 35.21,
+      "sourceEnd": 48.1,
+      "speed": 2,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Before: 0 of 4. After: 4 of 4",
+      "outStart": 29.99,
+      "outEnd": 34.8,
+      "source": ".rec/evals-improve.mp4",
+      "sourceStart": 48.19,
+      "sourceEnd": 53.0,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "One run each: the panel says it can't rule out chance",
+      "outStart": 34.5,
+      "outEnd": 37.83,
+      "source": ".rec/evals-improve.mp4",
+      "sourceStart": 53.07,
+      "sourceEnd": 56.4,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    }
+  ],
+  "disclosure": [
+    "Screen capture of the Copilot Evals panel, driven by a script in headless Chromium, December 11, 2026.",
+    "The pointer and click rings were drawn in so you can follow the actions.",
+    "Cut into 8 steps with crops and short crossfades. Speed changes are marked. No text was added."
+  ],
+  "limits": "Both runs in the comparison have one attempt per task."
+}

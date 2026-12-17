@@ -1,0 +1,50 @@
+{
+  "id": "demo",
+  "name": "Demonstration authenticity",
+  "version": "2.0",
+  "role": "Skeptical staff engineer who will try the workflow on Monday",
+  "question": "Does every section show the real workflow being done in GitHub Copilot Evals and on GitHub, on this repository, so the audience could repeat it?",
+  "scope": "For each section, find the demonstration. It must be a recording of GitHub Copilot Evals (the Copilot app plugin or VS Code extension) or of github.com (the pull request, its Actions check and the ruleset), operating on GitHub-ADLC content at a named commit. The repository's own command line (adlc run, adlc qualify) is not a substitute for Copilot Evals. A headless capture of the real panel is acceptable only when the clip discloses it and any drawn-in pointer. Synthesized terminal renders, animated text, static diagrams and slideware mock-ups are not demonstrations. Check that the slide tells the viewer what to watch for (captions or steps synced to the recording), that the recording shows a before and after, and that provenance names the app, repository commit, actions taken and capture date. A recording placed without context, or one where nothing visibly changes, fails.",
+  "sources": [
+    "Brame (2016), Effective educational videos, CBE-Life Sciences Education 15(4): signaling, segmenting, weeding",
+    "https://www.assertion-evidence.com/",
+    "https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview",
+    "User feedback 2026-12-10: 'record usage, computer use usage of the actual things we're doing in the IDE that the audience would use'",
+    "User feedback 2026-12-08: 'You're not supposed to just dump a random ass video without any context.'",
+    "User feedback 2026-12-11: 'show the recording of for Copilot evals. In the app, not whatever you were doing ... you just ran an app called ADLC, but that is not what we are doing'"
+  ],
+  "criteria": {
+    "real-tool-capture": [
+      "No section shows the real tools; demos are animated text, synthesized renders, or the repository's own command line instead of Copilot Evals.",
+      "Some sections record Copilot Evals or GitHub; others rely on mock-ups, terminal renders or a different app.",
+      "Every section records Copilot Evals or the pull request on github.com, operating on this repository, with any headless capture or drawn pointer disclosed.",
+      "Recordings show the exact steps an attendee would take, including approvals and settings, with nothing staged off-screen."
+    ],
+    "guided-viewing": [
+      "Recording is dropped on the slide or behind a button with no explanation.",
+      "A title exists but nothing tells the viewer what to look for or when.",
+      "Synced captions or numbered steps call out each moment that matters, and the slide states what the recording proves.",
+      "Viewers can jump to each step; the key frame is also visible as a still for when playback is not possible."
+    ],
+    "before-and-after": [
+      "Nothing visibly changes in the recording.",
+      "A change happens but the outcome is not legible at projection size.",
+      "The recording shows a starting state, an action and a legibly different result (for example FAIL then PASS, or 1 of 3 then 3 of 3).",
+      "The result shown in the recording is the same number used on the slide's chart."
+    ],
+    "provenance": [
+      "No record of how, when or where the recording was made.",
+      "Partial provenance (date only) or provenance that contradicts the footage.",
+      "Provenance names the capture method, app, repository commit, actions taken and date, and matches what the footage shows.",
+      "An attendee could reproduce the result from the published steps and files."
+    ]
+  },
+  "negative": "A recording of `adlc run` in a terminal, however real, fails real-tool-capture: the lesson is about GitHub Copilot Evals.",
+  "probes": [
+    "section-recordings",
+    "recording-provenance",
+    "recording-motion",
+    "recording-captions",
+    "no-repo-cli-demo"
+  ]
+}

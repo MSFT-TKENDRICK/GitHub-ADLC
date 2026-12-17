@@ -23,6 +23,7 @@ Azure, governance, evaluation, feature flags, and richer evidence collection.
 | Configure adapters and gates | [Configuration](#configuration) and [`docs/`](docs/) |
 | Add an adapter or stage | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
 | Operate incidents and hotfixes | [`docs/day2-operations.md`](docs/day2-operations.md) |
+| See the whole loop on this repository in a 40-minute talk | [Live deck](https://msft-tkendrick.github.io/GitHub-ADLC/deck/) and its source in [`deck/`](deck/) |
 
 ## Requirements
 
@@ -237,6 +238,7 @@ templates/         files used by adlc init
 examples/          briefs and optional Azure integration examples
 .github/workflows/ reusable workflow and gh-aw sources/locks
 .adlc/             this repository's dogfooding configuration
+deck/              the talk built on this repository (Slidev, standalone Node project)
 ```
 
 ## Development

@@ -1,0 +1,273 @@
+{
+  "id": "evals-ship",
+  "title": "Ship: generate the workflow, review it, and require its check",
+  "captureMethod": "playwright-headless-chromium-devtools-screencast",
+  "app": "GitHub Copilot Evals panel (GitHub Copilot app, plugin eval:copilot-evals) and github.com in headless Chromium, signed out (public pages)",
+  "pill": "Recorded in Copilot Evals and on GitHub",
+  "repository": "MSFT-TKENDRICK/GitHub-ADLC",
+  "commit": "a24a5bfc47323d4ab6713757057ecc84edff0e0d",
+  "pullRequest": 59,
+  "capturedAt": "2026-12-11T04:48:02.784000Z",
+  "durationSec": 69.73,
+  "captures": [
+    {
+      "capture": "ship",
+      "rawRecording": ".rec/evals-ship.mp4",
+      "startedAt": "2026-12-11T04:48:01.784Z",
+      "app": "GitHub Copilot Evals panel (GitHub Copilot app, plugin eval:copilot-evals)",
+      "headAtStart": "293262c5de3aac009870ddfb43afe2bd5f657bc4",
+      "workspace": "a worktree of GitHub-ADLC on branch eval-merge-gate (trusted folder)",
+      "folderTrusted": true,
+      "note": "Saved .github/workflows/evals.yml; committed unchanged as 8173eb0, then reviewed in a24a5bf."
+    },
+    {
+      "capture": "github",
+      "rawRecording": ".rec/evals-github.mp4",
+      "startedAt": "2026-12-11T05:08:29.049Z",
+      "app": "github.com in headless Chromium, signed out (public pages)",
+      "headAtStart": "a24a5bfc47323d4ab6713757057ecc84edff0e0d",
+      "workspace": "github.com/MSFT-TKENDRICK/GitHub-ADLC, pull request #59",
+      "note": "Actions run 48717328818 on the pull request's merge commit ed226e1: 4 trials, passed, 214,626 tokens. Ruleset 29256258 requires the evals check from GitHub Actions on the default branch. Signed-out pages do not show the merge box or job logs."
+    }
+  ],
+  "actions": [
+    "In Settings > CI pipeline, chose suite merge-gate and Manual + pull requests",
+    "Previewed local coverage: 1 eval, 4 tasks",
+    "Saved .github/workflows/evals.yml",
+    "On GitHub: the opened pull request, its Evals comment, the Actions run and job steps",
+    "Opened the review commit a24a5bf on the generated workflow",
+    "Opened ruleset 29256258: require the evals check from GitHub Actions on the default branch"
+  ],
+  "edits": {
+    "speedChanges": [
+      ".rec/evals-ship.mp4 1.0-7.2s at 1.5x",
+      ".rec/evals-ship.mp4 24.71-34.2s at 3x",
+      ".rec/evals-github.mp4 15.26-26.6s at 1.5x",
+      ".rec/evals-github.mp4 30.97-37.0s at 1.5x",
+      ".rec/evals-github.mp4 52.97-60.9s at 2x"
+    ],
+    "zoom": "Static crop per segment, scaled to 1920x1160; no pixels added or altered",
+    "transitions": "0.3s crossfade between segments",
+    "pointer": "The arrow and click ring were drawn into the page by the recording script so the actions can be followed",
+    "notCaptured": "Native dropdown lists (the chosen value is shown after the change)",
+    "burnedInText": false
+  },
+  "timeline": [
+    {
+      "caption": "Settings: CI pipeline",
+      "outStart": 0.0,
+      "outEnd": 4.13,
+      "source": ".rec/evals-ship.mp4",
+      "sourceStart": 1.0,
+      "sourceEnd": 7.2,
+      "speed": 1.5,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "The panel warns: the moving @v0 tag is less reproducible than a pinned commit",
+      "outStart": 3.83,
+      "outEnd": 9.54,
+      "source": ".rec/evals-ship.mp4",
+      "sourceStart": 7.29,
+      "sourceEnd": 13.0,
+      "speed": 1,
+      "crop": {
+        "x": 60,
+        "y": 536,
+        "w": 1200,
+        "h": 724
+      }
+    },
+    {
+      "caption": "Run the merge-gate suite",
+      "outStart": 9.24,
+      "outEnd": 10.5,
+      "source": ".rec/evals-ship.mp4",
+      "sourceStart": 13.04,
+      "sourceEnd": 14.3,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Start it on pull requests, and on demand",
+      "outStart": 10.2,
+      "outEnd": 20.6,
+      "source": ".rec/evals-ship.mp4",
+      "sourceStart": 14.3,
+      "sourceEnd": 24.7,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Check which evals the suite selects",
+      "outStart": 20.3,
+      "outEnd": 23.47,
+      "source": ".rec/evals-ship.mp4",
+      "sourceStart": 24.71,
+      "sourceEnd": 34.2,
+      "speed": 3,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Save: .github/workflows/evals.yml",
+      "outStart": 23.17,
+      "outEnd": 27.87,
+      "source": ".rec/evals-ship.mp4",
+      "sourceStart": 34.2,
+      "sourceEnd": 38.9,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "The pull request: the eval, the suite and the workflow",
+      "outStart": 27.57,
+      "outEnd": 30.17,
+      "source": ".rec/evals-github.mp4",
+      "sourceStart": 0.6,
+      "sourceEnd": 3.2,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "The check ran the eval in GitHub Actions and reported here",
+      "outStart": 29.87,
+      "outEnd": 37.87,
+      "source": ".rec/evals-github.mp4",
+      "sourceStart": 3.2,
+      "sourceEnd": 11.2,
+      "speed": 1,
+      "crop": {
+        "x": 100,
+        "y": 112,
+        "w": 1400,
+        "h": 846
+      }
+    },
+    {
+      "caption": "The job's steps: the fork guard did not apply; the eval ran",
+      "outStart": 37.57,
+      "outEnd": 45.13,
+      "source": ".rec/evals-github.mp4",
+      "sourceStart": 15.26,
+      "sourceEnd": 26.6,
+      "speed": 1.5,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "The review commit on the generated workflow",
+      "outStart": 44.83,
+      "outEnd": 48.85,
+      "source": ".rec/evals-github.mp4",
+      "sourceStart": 30.97,
+      "sourceEnd": 37.0,
+      "speed": 1.5,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Removed: the job-level skip. A skipped job counts as success",
+      "outStart": 48.55,
+      "outEnd": 52.44,
+      "source": ".rec/evals-github.mp4",
+      "sourceStart": 37.01,
+      "sourceEnd": 40.9,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Added: fail fork pull requests, and pin the action and Vally",
+      "outStart": 52.14,
+      "outEnd": 60.84,
+      "source": ".rec/evals-github.mp4",
+      "sourceStart": 40.9,
+      "sourceEnd": 49.6,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "The ruleset on main",
+      "outStart": 60.54,
+      "outEnd": 64.5,
+      "source": ".rec/evals-github.mp4",
+      "sourceStart": 52.97,
+      "sourceEnd": 60.9,
+      "speed": 2,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "It requires the evals check, from GitHub Actions",
+      "outStart": 64.2,
+      "outEnd": 69.72,
+      "source": ".rec/evals-github.mp4",
+      "sourceStart": 60.98,
+      "sourceEnd": 66.5,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    }
+  ],
+  "disclosure": [
+    "Screen capture of the Copilot Evals panel and signed-out GitHub pages, driven by a script in headless Chromium, December 11, 2026.",
+    "The pointer and click rings were drawn in so you can follow the actions.",
+    "Cut into 14 steps with crops and short crossfades. Speed changes are marked. No text was added."
+  ],
+  "limits": "GitHub pages were recorded signed out, so the merge box and job logs are not shown."
+}

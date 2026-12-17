@@ -1,0 +1,251 @@
+{
+  "id": "evals-grade",
+  "title": "Grade: check the answer and how it was produced, then run it",
+  "captureMethod": "playwright-headless-chromium-devtools-screencast",
+  "app": "GitHub Copilot Evals panel (GitHub Copilot app, plugin eval:copilot-evals)",
+  "pill": "Recorded in Copilot Evals",
+  "repository": "MSFT-TKENDRICK/GitHub-ADLC",
+  "commit": "a24a5bfc47323d4ab6713757057ecc84edff0e0d",
+  "pullRequest": 59,
+  "capturedAt": "2026-12-11T05:13:58.291000Z",
+  "durationSec": 64.53,
+  "captures": [
+    {
+      "capture": "source",
+      "rawRecording": ".rec/evals-source.mp4",
+      "startedAt": "2026-12-11T05:13:50.291Z",
+      "app": "GitHub Copilot Evals panel (GitHub Copilot app, plugin eval:copilot-evals)",
+      "headAtStart": "a24a5bfc47323d4ab6713757057ecc84edff0e0d",
+      "workspace": "a worktree of GitHub-ADLC on branch eval-merge-gate (trusted folder)",
+      "folderTrusted": true,
+      "note": "Read only; no run."
+    },
+    {
+      "capture": "grade",
+      "rawRecording": ".rec/evals-grade.mp4",
+      "startedAt": "2026-12-11T04:50:36.501Z",
+      "app": "GitHub Copilot Evals panel (GitHub Copilot app, plugin eval:copilot-evals)",
+      "headAtStart": "293262c5de3aac009870ddfb43afe2bd5f657bc4",
+      "workspace": "a worktree of GitHub-ADLC on branch eval-merge-gate (trusted folder)",
+      "folderTrusted": true,
+      "note": "The one live run in this deck: approved once (Allow once) at 2026-12-11T04:51:31Z. Job 69de7d2c, result eval-d037b8c8-0182-46f9-b538-ae56df1ab636. Vally 0.22.0, copilot-sdk, claude-sonnet-5.5, one attempt per task: 4 of 4 passed. Estimated agent cost $0.23 (Vally's list-price estimate). Run spans attribute every file-writing call to the security-adversary reviewer; the main agent made only the 4 delegation calls."
+    },
+    {
+      "capture": "report",
+      "rawRecording": ".rec/evals-report.mp4",
+      "startedAt": "2026-12-11T04:55:48.210Z",
+      "app": "GitHub Copilot Evals panel (GitHub Copilot app, plugin eval:copilot-evals)",
+      "headAtStart": "293262c5de3aac009870ddfb43afe2bd5f657bc4",
+      "workspace": "a worktree of GitHub-ADLC on branch eval-merge-gate (trusted folder)",
+      "folderTrusted": true,
+      "note": "Opens the saved result of that run (no new run). The panel's Observed tools line lists calls by both agents."
+    }
+  ],
+  "actions": [
+    "Opened the eval's Source tab",
+    "Scrolled to the shell-delegated-to-reviewer and shell-parent-did-not-write graders",
+    "Clicked Run eval; the review dialog listed 1 eval, 4 cases, 4 trials, possible token use and no sandbox",
+    "Chose Allow once and clicked Run",
+    "Followed the job in Activity until it completed",
+    "Opened the saved result: 4 passed; expanded risky-token-in-logs"
+  ],
+  "edits": {
+    "speedChanges": [
+      ".rec/evals-grade.mp4 21.7-47.4s at 8x",
+      ".rec/evals-grade.mp4 62.0-134.0s at 12x"
+    ],
+    "zoom": "Static crop per segment, scaled to 1920x1160; no pixels added or altered",
+    "transitions": "0.3s crossfade between segments",
+    "pointer": "The arrow and click ring were drawn into the page by the recording script so the actions can be followed",
+    "notCaptured": "Native dropdown lists (the chosen value is shown after the change)",
+    "burnedInText": false
+  },
+  "timeline": [
+    {
+      "caption": "The eval file, open in Copilot Evals",
+      "outStart": 0.0,
+      "outEnd": 4.5,
+      "source": ".rec/evals-source.mp4",
+      "sourceStart": 8.0,
+      "sourceEnd": 12.5,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "A check on the process: did the main agent hand the review over?",
+      "outStart": 4.2,
+      "outEnd": 7.58,
+      "source": ".rec/evals-source.mp4",
+      "sourceStart": 12.62,
+      "sourceEnd": 16.0,
+      "speed": 1,
+      "crop": {
+        "x": 80,
+        "y": 410,
+        "w": 1440,
+        "h": 870
+      }
+    },
+    {
+      "caption": "Another: the main agent may not write files",
+      "outStart": 7.28,
+      "outEnd": 16.48,
+      "source": ".rec/evals-source.mp4",
+      "sourceStart": 16.0,
+      "sourceEnd": 25.2,
+      "speed": 1,
+      "crop": {
+        "x": 80,
+        "y": 410,
+        "w": 1440,
+        "h": 870
+      }
+    },
+    {
+      "caption": "Run the eval",
+      "outStart": 16.18,
+      "outEnd": 18.88,
+      "source": ".rec/evals-grade.mp4",
+      "sourceStart": 19.0,
+      "sourceEnd": 21.7,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Copilot Evals prepares the run for review",
+      "outStart": 18.58,
+      "outEnd": 21.79,
+      "source": ".rec/evals-grade.mp4",
+      "sourceStart": 21.7,
+      "sourceEnd": 47.4,
+      "speed": 8,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Review first: what it can do and what it may cost. Approve this run only",
+      "outStart": 21.49,
+      "outEnd": 25.69,
+      "source": ".rec/evals-grade.mp4",
+      "sourceStart": 47.4,
+      "sourceEnd": 51.6,
+      "speed": 1,
+      "crop": {
+        "x": 190,
+        "y": 120,
+        "w": 1740,
+        "h": 1052
+      }
+    },
+    {
+      "caption": "Run: four tasks, one attempt each",
+      "outStart": 25.39,
+      "outEnd": 35.79,
+      "source": ".rec/evals-grade.mp4",
+      "sourceStart": 51.6,
+      "sourceEnd": 62.0,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "The agent works through the four tasks",
+      "outStart": 35.49,
+      "outEnd": 41.49,
+      "source": ".rec/evals-grade.mp4",
+      "sourceStart": 62.0,
+      "sourceEnd": 134.0,
+      "speed": 12,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Finished: the result is saved",
+      "outStart": 41.19,
+      "outEnd": 47.69,
+      "source": ".rec/evals-grade.mp4",
+      "sourceStart": 134.0,
+      "sourceEnd": 140.5,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "Open the result",
+      "outStart": 47.39,
+      "outEnd": 52.79,
+      "source": ".rec/evals-report.mp4",
+      "sourceStart": 3.5,
+      "sourceEnd": 8.9,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "4 of 4 pass",
+      "outStart": 52.49,
+      "outEnd": 58.56,
+      "source": ".rec/evals-report.mp4",
+      "sourceStart": 8.93,
+      "sourceEnd": 15.0,
+      "speed": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 2120,
+        "h": 1280
+      }
+    },
+    {
+      "caption": "The leak case: blocked, with the changed lines cited",
+      "outStart": 58.26,
+      "outEnd": 64.53,
+      "source": ".rec/evals-report.mp4",
+      "sourceStart": 15.13,
+      "sourceEnd": 21.4,
+      "speed": 1,
+      "crop": {
+        "x": 60,
+        "y": 428,
+        "w": 1408,
+        "h": 850
+      }
+    }
+  ],
+  "disclosure": [
+    "Screen capture of the Copilot Evals panel, driven by a script in headless Chromium, December 11, 2026.",
+    "The pointer and click rings were drawn in so you can follow the actions.",
+    "Cut into 12 steps with crops and short crossfades. Speed changes are marked. No text was added."
+  ],
+  "limits": "One attempt per task, so a single run cannot separate a real change from run-to-run variation."
+}

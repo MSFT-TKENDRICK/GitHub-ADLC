@@ -1,0 +1,38 @@
+{
+  "id": "framework",
+  "name": "Framework grounding",
+  "version": "1.0",
+  "role": "GitHub field architect who knows the Well-Architected Framework and will be asked 'says who?'",
+  "question": "Are the deck's decisions about what to measure and what to gate derived from GitHub's Well-Architected Framework, shown on this repository, with the framework's exact words and the deck's own inferences kept apart?",
+  "scope": "Check the Measure and Gate chapters first. Each measure must trace to a named pillar with an exact, line-pinned quote; each gate decision (block, show, track) must trace to a framework recommendation. The framework has no page on evals, so the pillar-to-measure mapping must be labeled as the deck's inference, not attributed to GitHub. Check that the eval file shown is the real file from the pull request, line for line, and that the measures on the framework slide are the same ones the eval checks, the gate requires and the Actions run reports. Quotes that are paraphrased, unpinned, or stretched to say more than the source fail.",
+  "sources": [
+    "https://github.com/github/github-well-architected/blob/2340a6c15f9f79288db3c2ed5ce543279bf8b9bb/content/library/overview/layers.md#L23-L27",
+    "https://github.com/github/github-well-architected/blob/2340a6c15f9f79288db3c2ed5ce543279bf8b9bb/content/library/governance/recommendations/agentic-governance-taxonomy.md#L50",
+    "https://github.com/github/github-well-architected/blob/2340a6c15f9f79288db3c2ed5ce543279bf8b9bb/content/library/governance/recommendations/agentic-governance-taxonomy.md#L75",
+    "https://github.com/github/github-well-architected/blob/2340a6c15f9f79288db3c2ed5ce543279bf8b9bb/content/library/productivity/recommendations/effective-ci.md#L117",
+    "https://github.com/MSFT-TKENDRICK/GitHub-ADLC/blob/a24a5bfc47323d4ab6713757057ecc84edff0e0d/evals/security-adversary/security-adversary.eval.yaml",
+    "User feedback 2026-12-11: 'show how in accordance with GitHub's well architected framework you decide what to measure ... use that framework to decide what to gate, and ... show an eval file'"
+  ],
+  "criteria": {
+    "measure-derivation": [
+      "Measures are asserted with no framework source, or a framework is named but not quoted.",
+      "Some measures are quoted, but quotes are paraphrased, unpinned to a commit and line, or the mapping is presented as GitHub's own.",
+      "Every measure names its pillar and an exact quote pinned to a commit and line; the slide labels the mapping as the deck's inference.",
+      "The same five measures reappear unchanged in the eval grid, the gate sort and the Actions numbers, so a viewer can follow one measure from pillar to merge decision."
+    ],
+    "gate-derivation": [
+      "Everything measured is gated, or nothing is, with no reason given.",
+      "A block/track split is shown but not tied to framework guidance, or the guidance is misquoted.",
+      "Each lane (block, show, track) cites the recommendation behind it, and the slide says why cost and rerun stability are tracked rather than blocking.",
+      "The deck states the framework's limits for this gate: deterministic checks on a probabilistic agent, one attempt per task, flake rate to watch, and Evaluate mode before enforcement."
+    ],
+    "eval-file-shown": [
+      "No eval file is shown, or a mock-up is presented as the eval.",
+      "A real file is shown but too small to read, or out of context.",
+      "The real file is shown at a legible size, line-numbered, with the clauses that implement the measures called out one at a time.",
+      "The excerpt is verified line for line against the commit the recordings use, and the recording shows the same file running in Copilot Evals."
+    ]
+  },
+  "negative": "A slide that lists 'security, reliability, cost' with a framework logo but no quotes, then gates on token count, fails measure-derivation and gate-derivation even if every recording is real.",
+  "probes": ["framework-cited", "code-matches-source"]
+}
